@@ -1,12 +1,24 @@
 # talk-sync
 
-A slideshow you drive from your phone while everyone else follows on theirs. One presenter, any number of viewers, no sign-in, no app, no dependencies beyond Python 3.
+**Drive a slideshow from your phone. Everyone else follows on theirs.**
 
-- **Audience** opens `/talk/` (hand out the link or a QR code). Their phone or the room screen shows the slide you are on and changes when you change it.
-- **Presenter** opens `/talk/present?key=YOUR_KEY` once. Swipe left or right, or use the buttons. Your speaker notes, the next slide's title and a running clock sit under the slide. Sideways, the slide sits left and the notes right.
-- **Slides** are one JSON file. Six slide kinds: title, big statement, bullet list, cards, big-number stats, close.
+![A phone showing the presenter view with notes next to a big screen showing the same slide](docs/hero.png)
 
-The server is 150 lines of Python standard library: it keeps the current slide number, pushes changes to viewers over Server-Sent Events, and falls back to polling if a phone's network drops the stream.
+No projector fights, no "can everyone see this", no app to install. You open one page on your phone and swipe; the audience opens one link (hand out a QR code) and their phones, or the room screen, show the slide you are on, the moment you change it.
+
+- **Presenter view**: the slide, your speaker notes, the next slide's title and a running clock. Swipe or tap. Hold the phone sideways and the notes move beside the slide.
+- **Audience view**: just the slide. No controls, no sign-in, nothing to tap.
+- **One JSON file is the deck.** Six slide kinds: title, big statement, list, cards, big numbers, close.
+- **Nothing to install.** 150 lines of Python standard library. Server-Sent Events push the slide; polling catches any phone whose network drops the stream.
+- **Survives you.** The current slide is kept on disk, so a restart does not lose your place.
+
+| Presenter, portrait | Presenter, sideways |
+| --- | --- |
+| ![Presenter portrait](docs/presenter-portrait.png) | ![Presenter landscape](docs/presenter-landscape.png) |
+
+| Audience phone | Audience screen |
+| --- | --- |
+| ![Audience phone](docs/audience-phone.png) | ![Audience screen](docs/audience-screen.png) |
 
 ## Run it
 
