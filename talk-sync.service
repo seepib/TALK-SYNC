@@ -1,0 +1,14 @@
+[Unit]
+Description=talk-sync (presenter-controlled slideshow)
+After=network-online.target
+
+[Service]
+User=you
+WorkingDirectory=/home/you/talk-sync
+Environment=TALK_PORT=8095
+ExecStart=/usr/bin/python3 /home/you/talk-sync/server.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

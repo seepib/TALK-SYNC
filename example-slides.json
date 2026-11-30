@@ -1,0 +1,80 @@
+{
+ "title": "Example deck",
+ "slides": [
+  {
+   "kind": "title",
+   "dark": true,
+   "eyebrow": "talk-sync",
+   "title": "A deck you drive from your phone",
+   "sub": "Everyone else follows on theirs",
+   "foot": "Your name \u00b7 your organisation",
+   "notes": "What you say on slide one. Only you see this."
+  },
+  {
+   "kind": "big",
+   "dark": false,
+   "eyebrow": "A section label",
+   "title": "One big statement per slide",
+   "sub": "An optional second line",
+   "notes": "Notes for slide two."
+  },
+  {
+   "kind": "list",
+   "title": "A list slide",
+   "items": [
+    "First point",
+    "Second point",
+    "Third point"
+   ],
+   "notes": "Keep lists to five items."
+  },
+  {
+   "kind": "cards",
+   "title": "Cards",
+   "sub": "Three or four boxes",
+   "cards": [
+    [
+     "Heading",
+     "One line of detail"
+    ],
+    [
+     "Heading",
+     "One line of detail"
+    ],
+    [
+     "Heading",
+     "One line of detail"
+    ]
+   ],
+   "notes": "Four cards become a two-by-two grid."
+  },
+  {
+   "kind": "stats",
+   "title": "Big numbers",
+   "sub": "Up to three",
+   "stats": [
+    [
+     "42%",
+     "of something"
+    ],
+    [
+     "3x",
+     "faster"
+    ],
+    [
+     "1",
+     "idea per slide"
+    ]
+   ],
+   "notes": "Say where each number comes from."
+  },
+  {
+   "kind": "big",
+   "dark": true,
+   "title": "The last slide.",
+   "sub": "Questions",
+   "foot": "A link or a thank-you",
+   "notes": "Close."
+  }
+ ]
+}
